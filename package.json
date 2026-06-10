@@ -1,0 +1,35 @@
+{
+  "name": "syam-init",
+  "version": "0.0.1",
+  "description": "Interactive project initializer CLI supporting npm, pnpm, yarn, deno, and bun.",
+  "type": "module",
+  "bin": {
+    "syam": "bin/index.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "keywords": [
+    "syam",
+    "init",
+    "create",
+    "scaffold",
+    "generator",
+    "cli"
+  ],
+  "author": "udenbaguse <udenbaguselord@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/udenbaguse/syam-init.git"
+  },
+  "bugs": {
+    "url": "https://github.com/udenbaguse/syam-init.git/issues"
+  },
+  "homepage": "https://github.com/udenbaguse/syam-init.git#readme",
+  "dependencies": {
+    "@clack/prompts": "^1.5.1",
+    "picocolors": "^1.1.1"
+  }
+}
